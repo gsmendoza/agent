@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, height=720, initial-scale=1.0" />
+  <title>{{LESSON_TITLE}}</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background-color: #ffffff;
+      color: #121212;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Modeled on @slidev/theme-default light cover layout */
+    .slidev-layout.cover {
+      display: grid;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      padding: 72px 96px;
+    }
+
+    .cover-content {
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 76px;
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-left: -0.05em;
+      margin-bottom: 24px;
+      color: #121212;
+      word-wrap: break-word;
+    }
+
+    h2 {
+      font-size: 38px;
+      font-weight: 400;
+      line-height: 1.35;
+      color: rgba(18, 18, 18, 0.65);
+    }
+
+    h2:empty {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="slidev-layout cover">
+    <div class="cover-content">
+      <h1>{{LESSON_TITLE}}</h1>
+      <h2>{{SERIES_TITLE}}</h2>
+    </div>
+  </div>
+</body>
+</html>
